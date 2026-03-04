@@ -1,0 +1,16 @@
+<% layout('/Layout/boilerplate') -%>
+
+<body>
+  <h1>hello data</h1>
+
+  <% for (let list of Lists) { %>
+    <ul>
+      <li>
+        <a href="/listing/<%= list._id %>">
+          <%= list.title %>
+        </a>
+      </li>
+    </ul>
+  <% } %>
+
+</body>
